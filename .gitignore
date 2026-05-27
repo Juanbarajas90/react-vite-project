@@ -1,0 +1,36 @@
+#dependencias
+# No subo esta carpeta porque pesa muchísimo y se puede recrear con 'npm install'
+node_modules/
+
+#relacionado con la herramienta vite
+# Aquí se guarda lo que Vite compila para subir a internet, no lo necesito en el código fuente
+dist/
+dist-ssr/
+
+
+# Protejo mis credenciales, tokens y variables que solo uso en mi computadora
+*.local
+
+
+# Evito llenar mi repo con textos de errores viejos que generan Node, Yarn o Pnpm
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+#Ignoro mis configuraciones personales del editor, pero mantengo las extensiones recomendadas para el equipo
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+#Bloqueo los archivos ocultos que crean Windows y Mac automáticamente
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

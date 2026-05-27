@@ -1,0 +1,32 @@
+/* Estilos limpios para Footer */
+.footer {
+    margin-top: 14px;
+    padding: 20px 22px;
+    text-align: center;
+    background: #000000;
+    color: #171934;
+    border-top: 3px solid #76b8fe;
+    border-radius: 0 0 16px 16px;
+}
+.footer p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #fffbf4;
+}
+.footer nav ul {
+    list-style: none;
+    margin: 12px auto 0;
+    padding: 0;
+    display: inline-flex;
+    gap: 12px;
+}
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+.footer a:hover {
+    color: #76b8fe;
+}

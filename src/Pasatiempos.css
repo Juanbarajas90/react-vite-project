@@ -1,0 +1,28 @@
+/* Estilos limpios para Pasatiempos */
+.cont-pasatiempos {
+    background: #fffbf4;
+    padding: 22px;
+    border-radius: 16px;
+    border-top: 3px solid #583a03;
+    box-shadow: 0 10px 26px rgba(23,25,52,0.05);
+    margin-bottom: 1px;
+}
+.cont-pasatiempos h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.35rem;
+    color: #171934;
+}
+.cont-pasatiempos p {
+    margin: 0 0 14px 0;
+    color: #77767c;
+    line-height: 1.7;
+}
+.hobbies-list {
+    margin: 0;
+    padding-left: 18px;
+    color: #171934;
+}
+.hobbies-list li {
+    margin-bottom: 8px;
+    line-height: 1.55;
+}

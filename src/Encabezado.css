@@ -1,0 +1,49 @@
+/* Estilos limpios para Encabezado */
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px;
+    background: #fffbf4;
+    border-top: 3px solid #583a03;
+    border-radius: 1px;
+    color: #171934;
+    margin-bottom: 2px;
+}
+.encabezado .brand {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.encabezado .brand h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    letter-spacing: -0.02em;
+    color: #171934;
+}
+.encabezado .texto-encab {
+    margin: 0;
+    font-size: 0.96rem;
+    color: #2a2253;
+}
+.encab-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.encab-nav a {
+    color: #171934;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: #e2e2e2;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+.encab-nav a:hover {
+    background: #000000;
+    transform: translateY(-1px);
+    color:#ffffff
+}

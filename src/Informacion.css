@@ -1,0 +1,33 @@
+/* Estilos limpios para Informacion */
+.cont-info {
+    background: #fffbf4;
+    padding: 22px;
+    border-radius: 4px;
+    border-top: 3px solid #76b8fe;
+    box-shadow: 0 10px 30px rgba(23,25,52,0.05);
+    margin-bottom: 1px;
+}
+.cont-info h2 {
+    margin: 0 0 12px 0;
+    font-size: 1.45rem;
+    color: #171934;
+}
+.cont-info p {
+    margin: 0 0 14px 0;
+    color: #77767c;
+    line-height: 1.7;
+}
+.cont-info h3 {
+    margin: 20px 0 10px 0;
+    font-size: 1.15rem;
+    color: #171934;
+}
+.info-list {
+    margin: 0;
+    padding-left: 18px;
+    color: #171934;
+}
+.info-list li {
+    margin-bottom: 8px;
+    line-height: 1.55;
+}
